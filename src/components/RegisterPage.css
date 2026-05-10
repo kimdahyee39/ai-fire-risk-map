@@ -1,0 +1,19 @@
+.register-container {
+  width: 100%;
+  height: 100vh;
+  background-image: url('./images/register_bg.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.register-box {
+  background: rgba(255,255,255,0.85);
+  padding: 18px;
+  border-radius: 12px;
+  width: 340px;
+  display: flex;
+  gap: 12px;
+}
